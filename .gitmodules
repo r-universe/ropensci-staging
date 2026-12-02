@@ -94,6 +94,9 @@
 [submodule "pladdrr"]
 	path = pladdrr
 	url = https://github.com/humlab-speech/pladdrr
+[submodule "prolfqua"]
+	path = prolfqua
+	url = https://github.com/fgcz/prolfqua
 [submodule "qualtdict"]
 	path = qualtdict
 	url = https://github.com/lyh970817/qualtdict
