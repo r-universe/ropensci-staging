@@ -45,6 +45,9 @@
 [submodule "csquares"]
 	path = csquares
 	url = https://github.com/pepijn-devries/csquares
+[submodule "dseams"]
+	path = dseams
+	url = https://github.com/d-SEAMS/dseams-r
 [submodule "dyadicMarkov"]
 	path = dyadicMarkov
 	url = https://github.com/BoellenruecherM/dyadicMarkov-public
