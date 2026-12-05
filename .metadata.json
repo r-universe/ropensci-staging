@@ -1,5 +1,15 @@
 [
   {
+    "package": "datasusr",
+    "metadata": {
+      "review": {
+        "id": 835,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/835"
+      }
+    }
+  },
+  {
     "package": "dseams",
     "metadata": {
       "review": {
