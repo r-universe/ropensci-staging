@@ -45,6 +45,9 @@
 [submodule "csquares"]
 	path = csquares
 	url = https://github.com/pepijn-devries/csquares
+[submodule "datagrade"]
+	path = datagrade
+	url = https://github.com/ohalukdemirhan/datagrade
 [submodule "datasusr"]
 	path = datasusr
 	url = https://github.com/StrategicProjects/datasusr
