@@ -36,6 +36,9 @@
 [submodule "bridgr"]
 	path = bridgr
 	url = https://github.com/marcburri/bridgr
+[submodule "cdmetapopR"]
+	path = cdmetapopR
+	url = https://github.com/ComputationalEcologyLab/cdmetapopR
 [submodule "corila"]
 	path = corila
 	url = https://github.com/rauschenberger/corila
@@ -127,3 +130,6 @@
 [submodule "tezr"]
 	path = tezr
 	url = https://github.com/emraher/tezr
+[submodule "tsdrtools"]
+	path = tsdrtools
+	url = https://github.com/capro-uio/tsdrtools

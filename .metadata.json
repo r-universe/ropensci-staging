@@ -1,5 +1,25 @@
 [
   {
+    "package": "cdmetapopR",
+    "metadata": {
+      "review": {
+        "id": 842,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/842"
+      }
+    }
+  },
+  {
+    "package": "tsdrtools",
+    "metadata": {
+      "review": {
+        "id": 841,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/841"
+      }
+    }
+  },
+  {
     "package": "datagrade",
     "metadata": {
       "review": {
