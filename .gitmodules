@@ -54,9 +54,6 @@
 [submodule "datasusr"]
 	path = datasusr
 	url = https://github.com/StrategicProjects/datasusr
-[submodule "dseams"]
-	path = dseams
-	url = https://github.com/d-SEAMS/dseams-r
 [submodule "dyadicMarkov"]
 	path = dyadicMarkov
 	url = https://github.com/BoellenruecherM/dyadicMarkov-public
