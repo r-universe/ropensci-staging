@@ -1,5 +1,15 @@
 [
   {
+    "package": "datasusr",
+    "metadata": {
+      "review": {
+        "id": 843,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/843"
+      }
+    }
+  },
+  {
     "package": "cdmetapopR",
     "metadata": {
       "review": {
@@ -26,16 +36,6 @@
         "id": 836,
         "organization": "rOpenSci Software Review",
         "url": "https://github.com/ropensci/software-review/issues/836"
-      }
-    }
-  },
-  {
-    "package": "datasusr",
-    "metadata": {
-      "review": {
-        "id": 835,
-        "organization": "rOpenSci Software Review",
-        "url": "https://github.com/ropensci/software-review/issues/835"
       }
     }
   },
