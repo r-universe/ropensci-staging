@@ -58,6 +58,9 @@
 	path = dyadicMarkov
 	url = https://github.com/BoellenruecherM/dyadicMarkov-public
 	branch = ropensci-review-refinements
+[submodule "edaphos"]
+	path = edaphos
+	url = https://github.com/HugoMachadoRodrigues/edaphos
 [submodule "emodnet.wcs"]
 	path = emodnet.wcs
 	url = https://github.com/EMODnet/emodnet.wcs

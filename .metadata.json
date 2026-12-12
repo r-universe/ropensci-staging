@@ -1,5 +1,15 @@
 [
   {
+    "package": "edaphos",
+    "metadata": {
+      "review": {
+        "id": 844,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/844"
+      }
+    }
+  },
+  {
     "package": "datasusr",
     "metadata": {
       "review": {
