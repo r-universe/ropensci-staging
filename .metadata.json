@@ -1,5 +1,15 @@
 [
   {
+    "package": "dseams",
+    "metadata": {
+      "review": {
+        "id": 845,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/845"
+      }
+    }
+  },
+  {
     "package": "edaphos",
     "metadata": {
       "review": {
