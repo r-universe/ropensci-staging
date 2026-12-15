@@ -133,6 +133,3 @@
 [submodule "tezr"]
 	path = tezr
 	url = https://github.com/emraher/tezr
-[submodule "tsdrtools"]
-	path = tsdrtools
-	url = https://github.com/capro-uio/tsdrtools

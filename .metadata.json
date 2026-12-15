@@ -40,16 +40,6 @@
     }
   },
   {
-    "package": "tsdrtools",
-    "metadata": {
-      "review": {
-        "id": 841,
-        "organization": "rOpenSci Software Review",
-        "url": "https://github.com/ropensci/software-review/issues/841"
-      }
-    }
-  },
-  {
     "package": "datagrade",
     "metadata": {
       "review": {
