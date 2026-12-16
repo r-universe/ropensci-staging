@@ -94,6 +94,9 @@
 [submodule "nadir"]
 	path = nadir
 	url = https://github.com/ctesta01/nadir
+[submodule "nodecode"]
+	path = nodecode
+	url = https://github.com/nodecode-ai/nodecode-r
 [submodule "nonabsdid"]
 	path = nonabsdid
 	url = https://github.com/takuma1102/nonabsdid

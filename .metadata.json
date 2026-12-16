@@ -1,5 +1,15 @@
 [
   {
+    "package": "nodecode",
+    "metadata": {
+      "review": {
+        "id": 846,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/846"
+      }
+    }
+  },
+  {
     "package": "dseams",
     "metadata": {
       "review": {
