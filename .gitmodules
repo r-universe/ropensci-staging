@@ -73,6 +73,9 @@
 [submodule "fcmconfr"]
 	path = fcmconfr
 	url = https://github.com/bhroston/fcmconfr
+[submodule "foodmatchr"]
+	path = foodmatchr
+	url = https://github.com/nicholustintzaw/foodmatchr
 [submodule "grumpy"]
 	path = grumpy
 	url = https://github.com/Bisaloo/grumpy

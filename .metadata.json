@@ -1,5 +1,15 @@
 [
   {
+    "package": "foodmatchr",
+    "metadata": {
+      "review": {
+        "id": 847,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/847"
+      }
+    }
+  },
+  {
     "package": "nodecode",
     "metadata": {
       "review": {
