@@ -33,6 +33,9 @@
 [submodule "ReliaGrowR"]
 	path = ReliaGrowR
 	url = https://github.com/paulgovan/ReliaGrowR
+[submodule "SpeciesPoolR"]
+	path = SpeciesPoolR
+	url = https://github.com/derek-corcoran-barrios/SpeciesPoolR
 [submodule "bridgr"]
 	path = bridgr
 	url = https://github.com/marcburri/bridgr
